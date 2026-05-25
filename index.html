@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Mujtaba Asim — Business &amp; Information Systems</title>
+  <meta name="description" content="Business & Information Systems student at UMT with hands-on experience in data analytics, predictive modeling, EDA, RapidMiner, and enterprise ERP systems (Odoo/SAP).">
+  <meta name="keywords" content="Muhammad Mujtaba Asim, Business Information Systems, Data Analysis, Python, EDA, RapidMiner, Odoo, SAP, UMT, Lahore, Internship">
+  <meta name="author" content="Muhammad Mujtaba Asim">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Muhammad Mujtaba Asim — Business &amp; Information Systems">
+  <meta property="og:description" content="Data Analytics · ERP (Odoo/SAP) · AI Solution Design · UMT · Abacus TalentX Intern Candidate">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='system-ui%2Csans-serif' font-size='13' font-weight='800' fill='white' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --indigo:        #4f46e5;
+      --indigo-mid:    #4338ca;
+      --indigo-light:  #6366f1;
+      --indigo-pale:   #eef2ff;
+      --indigo-border: #c7d2fe;
+      --violet:        #7c3aed;
+      --dark:          #1e1b4b;
+      --dark-mid:      #312e81;
+      --text:          #1e293b;
+      --text-light:    #475569;
+      --muted:         #94a3b8;
+      --border:        #e2e8f0;
+      --surface:       #f8fafc;
+      --white:         #ffffff;
+    }
+
+    html { font-size: 16px; }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page { max-width: 960px; margin: 0 auto; background: var(--white); }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── HEADER ─────────────────────────────────────────────── */
+    .cv-header {
+      background: var(--dark);
+      padding: 26px 40px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-accent {
+      height: 4px;
+      background: linear-gradient(90deg, var(--indigo) 0%, var(--indigo-light) 55%, transparent 100%);
+    }
+
+    .header-photo-wrap {
+      width: 82px; height: 82px; border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 3px solid var(--indigo-light);
+      box-shadow: 0 0 0 4px rgba(99,102,241,0.25);
+    }
+
+    .header-photo {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+      transform: scale(1.45);
+      transform-origin: center 25%;
+      display: block;
+    }
+
+    .header-left { flex: 1; min-width: 0; }
+
+    .header-left h1 {
+      font-size: 2.3rem; font-weight: 800;
+      color: #ffffff; letter-spacing: -0.5px;
+      line-height: 1; margin-bottom: 6px;
+    }
+
+    .header-left .headline {
+      font-size: 0.875rem; font-weight: 400;
+      color: #94a3b8; margin-bottom: 3px; letter-spacing: 0.2px;
+    }
+
+    .header-left .current-co {
+      font-size: 0.8125rem; font-weight: 500; color: #a5b4fc;
+    }
+
+    .header-right {
+      display: flex; flex-direction: column;
+      align-items: flex-end; gap: 6px; flex-shrink: 0;
+    }
+
+    .contact-row {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 0.8rem; color: #cbd5e1;
+    }
+    .contact-row a { color: #a5b4fc; }
+    .contact-row a:hover { color: #818cf8; }
+    .contact-row svg { width: 13px; height: 13px; opacity: 0.65; flex-shrink: 0; }
+
+    /* ── BODY LAYOUT ─────────────────────────────────────────── */
+    .cv-body { display: grid; grid-template-columns: 1fr 220px; }
+
+    .cv-main {
+      padding: 22px 28px 32px 40px;
+      border-right: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    .cv-sidebar { padding: 22px 22px 32px 22px; background: var(--surface); }
+
+    /* ── SECTIONS ────────────────────────────────────────────── */
+    .section { margin-bottom: 20px; }
+    .section:last-child { margin-bottom: 0; }
+
+    .section-title {
+      font-size: 0.6875rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1.4px;
+      color: var(--indigo); padding-bottom: 5px;
+      border-bottom: 2px solid var(--indigo);
+      margin-bottom: 13px;
+    }
+
+    /* ── SUMMARY ─────────────────────────────────────────────── */
+    .summary { font-size: 0.8375rem; line-height: 1.68; color: var(--text-light); }
+    .summary strong { color: var(--text); font-weight: 600; }
+
+    /* ── PROJECT / EXPERIENCE ITEMS ──────────────────────────── */
+    .exp-item { margin-bottom: 16px; page-break-inside: avoid; }
+    .exp-item:last-child { margin-bottom: 0; }
+
+    .exp-meta {
+      display: flex; justify-content: space-between;
+      align-items: flex-start; gap: 12px; margin-bottom: 5px;
+    }
+
+    .exp-role { font-size: 0.9375rem; font-weight: 700; color: var(--dark); margin-bottom: 1px; }
+    .exp-company { font-size: 0.825rem; font-weight: 600; color: var(--indigo); margin-bottom: 1px; }
+    .exp-sub { font-size: 0.75rem; color: var(--muted); }
+
+    .exp-date-loc { text-align: right; flex-shrink: 0; }
+    .exp-date { display: block; font-size: 0.775rem; font-weight: 600; color: var(--text-light); white-space: nowrap; }
+    .exp-loc { display: block; font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+
+    .exp-divider { border: none; border-top: 1px solid var(--border); margin: 14px 0; }
+
+    /* Stack badge row under project title */
+    .proj-stack {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    /* Award badge */
+    .award-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #92400e;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 4px;
+      padding: 2px 8px;
+      margin-bottom: 6px;
+    }
+
+    ul.bl { list-style: none; padding: 0; margin: 0; }
+    ul.bl li {
+      font-size: 0.8125rem; line-height: 1.62;
+      padding-left: 13px; position: relative;
+      margin-bottom: 3px; color: var(--text);
+    }
+    ul.bl li::before {
+      content: '▸'; position: absolute; left: 0;
+      color: var(--indigo-light); font-size: 0.65rem; top: 4px;
+    }
+    ul.bl li strong { color: var(--dark); font-weight: 600; }
+
+    /* ── EDUCATION ───────────────────────────────────────────── */
+    .edu-item { margin-bottom: 10px; page-break-inside: avoid; }
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-degree { font-size: 0.875rem; font-weight: 700; color: var(--text); }
+    .edu-school { font-size: 0.825rem; font-weight: 600; color: var(--indigo); }
+    .edu-meta { font-size: 0.775rem; color: var(--muted); line-height: 1.55; }
+
+    /* ── SIDEBAR ─────────────────────────────────────────────── */
+    .skill-group { margin-bottom: 12px; }
+
+    .skill-group-title {
+      font-size: 0.65rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.8px;
+      color: var(--muted); margin-bottom: 5px;
+    }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+
+    .tag {
+      font-size: 0.7rem; background: var(--white); color: var(--text);
+      padding: 2px 7px; border-radius: 4px;
+      border: 1px solid var(--border); line-height: 1.5;
+    }
+
+    .tag.hi {
+      background: var(--indigo-pale); color: var(--indigo-mid);
+      border-color: var(--indigo-border); font-weight: 600;
+    }
+
+    .tag.learning {
+      background: #fff7ed; color: #c2410c;
+      border-color: #fed7aa; font-weight: 600;
+    }
+
+    .sb-list { list-style: none; padding: 0; }
+    .sb-list li {
+      font-size: 0.775rem; color: var(--text);
+      padding: 3px 0; border-bottom: 1px solid var(--border); line-height: 1.45;
+    }
+    .sb-list li:last-child { border-bottom: none; }
+
+    /* ── PRINT ───────────────────────────────────────────────── */
+    @page { size: A4; margin: 10mm 12mm; }
+    @media print {
+      html { font-size: 10.5px; }
+      body { background: white; }
+      .page { max-width: 100%; box-shadow: none; margin: 0; }
+      .cv-header, .cv-sidebar, .tag.hi, .tag.learning, .header-accent, .award-badge {
+        -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      }
+      .edu-item { page-break-inside: avoid; }
+      .header-photo-wrap { display: none !important; }
+      .cv-header { padding: 16px 28px; }
+      .header-left h1 { font-size: 2rem; margin-bottom: 4px; }
+      .cv-main { padding: 12px 16px 18px 22px; }
+      .cv-sidebar { padding: 12px 12px 18px 12px; }
+      .section { margin-bottom: 10px; }
+      .section-title { margin-bottom: 8px; padding-bottom: 3px; }
+      .exp-item { margin-bottom: 9px; }
+      .exp-divider { margin: 7px 0; }
+      ul.bl li { margin-bottom: 2px; line-height: 1.5; }
+      .summary { line-height: 1.55; }
+      .skill-group { margin-bottom: 9px; }
+      .download-btn { display: none !important; }
+    }
+
+    /* ── DOWNLOAD BUTTON ──────────────────────────────────────── */
+    .download-btn {
+      position: fixed; bottom: 28px; right: 28px; z-index: 200;
+      display: flex; align-items: center; gap: 9px;
+      background: var(--indigo); color: #fff; border: none;
+      border-radius: 10px; padding: 13px 22px;
+      font-family: inherit; font-size: 0.875rem; font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(79,70,229,0.45), 0 1px 4px rgba(0,0,0,0.15);
+      transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+    }
+    .download-btn:hover {
+      background: var(--indigo-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(79,70,229,0.5), 0 2px 6px rgba(0,0,0,0.15);
+    }
+    .download-btn:active { transform: translateY(0); }
+    .download-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ── SCREEN CHROME ───────────────────────────────────────── */
+    @media screen {
+      body { background: #ede9fe; }
+      .page { box-shadow: 0 4px 40px rgba(0,0,0,0.14); margin: 28px auto; }
+    }
+
+    @media (max-width: 700px) {
+      .cv-header { flex-direction: column; align-items: flex-start; }
+      .header-right { align-items: flex-start; }
+      .cv-body { grid-template-columns: 1fr; }
+      .cv-sidebar { border-top: 1px solid var(--border); }
+      .exp-meta { flex-direction: column; gap: 2px; }
+      .exp-date-loc { text-align: left; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="page">
+
+  <!-- ═══ HEADER ═══════════════════════════════════════════════════ -->
+  <header class="cv-header">
+    <div class="header-photo-wrap">
+      <img class="header-photo" src="ChatGPT Image May 25, 2026 at 09_12_56 PM.png" alt="Muhammad Mujtaba Asim">
+    </div>
+    <div class="header-left">
+      <h1>Muhammad Mujtaba Asim</h1>
+      <div class="headline">Business &amp; Information Systems · Data Analytics · ERP &amp; Enterprise Solutions</div>
+      <div class="current-co">University of Management &amp; Technology (UMT) &bull; 6th Semester &bull; Lahore, Pakistan</div>
+    </div>
+    <div class="header-right">
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:mujtabaasim701@gmail.com">mujtabaasim701@gmail.com</a>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5 19.79 19.79 0 01.01 4.82 2 2 0 012 2.68h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.5a16 16 0 006.59 6.59l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <span>(+92) 313-4006996</span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        <a href="https://www.linkedin.com/in/mujtaba-asim-75092b244" target="_blank" rel="noopener">linkedin.com/in/mujtaba-asim</a>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Lahore, Pakistan</span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <a href="portfolio.html" target="_blank" rel="noopener">Portfolio</a>
+      </div>
+    </div>
+  </header>
+  <div class="header-accent"></div>
+
+  <!-- ═══ BODY ══════════════════════════════════════════════════════ -->
+  <div class="cv-body">
+
+    <!-- ── MAIN COLUMN ────────────────────────────────────────────── -->
+    <main class="cv-main">
+
+      <!-- SUMMARY -->
+      <section class="section">
+        <div class="section-title">Profile</div>
+        <p class="summary">
+          <strong>Business &amp; Information Systems</strong> undergraduate at UMT (6th semester, graduating 2027) with hands-on experience in <strong>data analytics, predictive modelling, and AI-driven solution design</strong>. Conducted a university-recognised EDA study on real cafeteria consumer data — <strong>awarded 2nd place at the institutional project exhibition</strong> and featured on the university website. Built predictive healthcare data mining workflows in RapidMiner and co-designed SwiftServe, an AI-powered workforce marketplace concept. Currently developing proficiency in <strong>Odoo ERP</strong> as a pathway into enterprise digital transformation — directly aligned with consulting-led implementation work. Combines analytical thinking with business acumen, and demonstrates consistent leadership as <strong>Class Representative</strong> and team lead across academic project deliveries.
+        </p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section">
+        <div class="section-title">Academic Projects</div>
+
+        <!-- ─ EDA PROJECT ─ -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div>
+              <div class="exp-role">Exploratory Data Analysis — University Cafeteria</div>
+              <div class="exp-company">Academic Project &bull; University of Management &amp; Technology</div>
+              <div class="proj-stack">Python · Google Colab · Pandas · Matplotlib · Seaborn · NumPy · Excel</div>
+            </div>
+            <div class="exp-date-loc">
+              <span class="exp-date">2024</span>
+              <span class="exp-loc">Lahore, Pakistan</span>
+            </div>
+          </div>
+          <div class="award-badge">
+            🏆 2nd Place — UMT Project Exhibition &bull; Featured on University Website
+          </div>
+          <ul class="bl">
+            <li>Collected and structured <strong>survey data from 200 students</strong> to analyse purchasing behaviour, peak cafeteria hours, high-demand products, and underperforming menu items.</li>
+            <li>Performed <strong>data cleaning, missing-value handling, and statistical analysis</strong> in Python (Google Colab) — producing visualisations that surfaced actionable inventory and product-mix recommendations.</li>
+            <li>Generated <strong>business insights</strong> to support data-driven decision-making for cafeteria management — translating raw data into a structured narrative for a non-technical audience.</li>
+            <li>Presented findings at the university project exhibition; project <strong>secured 2nd position</strong> out of all competing teams and was officially featured on the UMT website.</li>
+          </ul>
+        </div>
+
+        <hr class="exp-divider">
+
+        <!-- ─ HEALTHCARE DATA MINING ─ -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div>
+              <div class="exp-role">Healthcare Data Mining — Patient Stay Prediction</div>
+              <div class="exp-company">Academic Project &bull; University of Management &amp; Technology</div>
+              <div class="proj-stack">RapidMiner &bull; Predictive Modelling &bull; Data Preprocessing</div>
+            </div>
+            <div class="exp-date-loc">
+              <span class="exp-date">2024</span>
+              <span class="exp-loc">Lahore, Pakistan</span>
+            </div>
+          </div>
+          <ul class="bl">
+            <li>Built an end-to-end <strong>predictive data mining workflow in RapidMiner</strong> using a real-world healthcare dataset on hospital patient admissions.</li>
+            <li>Performed <strong>data cleaning, filtering, feature selection, and model training</strong> — applying classification techniques to predict patient stay duration patterns.</li>
+            <li>Extracted operational insights on <strong>hospital resource utilisation and patient flow</strong>, framing findings in terms of actionable operational improvements for healthcare administrators.</li>
+          </ul>
+        </div>
+
+        <hr class="exp-divider">
+
+        <!-- ─ SWIFTSERVE ─ -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div>
+              <div class="exp-role">SwiftServe — AI-Based Workforce Hiring Platform</div>
+              <div class="exp-company">Concept &amp; Solution Design Project &bull; University of Management &amp; Technology</div>
+              <div class="proj-stack">AI Solution Design &bull; Business Analysis &bull; Product Conceptualisation</div>
+            </div>
+            <div class="exp-date-loc">
+              <span class="exp-date">2024</span>
+              <span class="exp-loc">Lahore, Pakistan</span>
+            </div>
+          </div>
+          <ul class="bl">
+            <li>Conceptualised and designed <strong>SwiftServe</strong> — an AI-powered marketplace connecting customers with on-demand local service workers (plumbers, carpenters, electricians, labourers).</li>
+            <li>Proposed an <strong>AI-based worker matching engine</strong> with intelligent pricing estimation and real-time negotiation support — reducing friction in informal labour hiring for busy professionals.</li>
+            <li>Conducted <strong>stakeholder analysis and requirements gathering</strong>, defining user personas, core platform workflows, and a go-to-market framing for the solution.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section">
+        <div class="section-title">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">BS Business &amp; Information Systems</div>
+          <div class="edu-school">University of Management &amp; Technology (UMT), Lahore</div>
+          <div class="edu-meta">2022 – Expected 2027 &nbsp;&bull;&nbsp; Currently in 6th Semester</div>
+          <div class="edu-meta" style="margin-top:3px;">Relevant coursework: Data Analytics, Business Intelligence, Information Systems, Database Management, ERP Fundamentals</div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ── SIDEBAR ────────────────────────────────────────────────── -->
+    <aside class="cv-sidebar">
+
+      <section class="section">
+        <div class="section-title">Technical Skills</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Data &amp; Analytics</div>
+          <div class="tags">
+            <span class="tag hi">Python</span>
+            <span class="tag hi">EDA</span>
+            <span class="tag hi">RapidMiner</span>
+            <span class="tag">Google Colab</span>
+            <span class="tag">Data Visualisation</span>
+            <span class="tag">Statistical Analysis</span>
+            <span class="tag">Data Cleaning</span>
+            <span class="tag">Predictive Modelling</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Business Tools</div>
+          <div class="tags">
+            <span class="tag hi">Microsoft Excel</span>
+            <span class="tag">MS Office Suite</span>
+            <span class="tag">Google Workspace</span>
+            <span class="tag">PowerPoint</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Currently Developing</div>
+          <div class="tags">
+            <span class="tag learning">Odoo ERP</span>
+            <span class="tag learning">SAP Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Business Skills</div>
+          <div class="tags">
+            <span class="tag">Business Analysis</span>
+            <span class="tag">Requirements Gathering</span>
+            <span class="tag">Stakeholder Mapping</span>
+            <span class="tag">Process Documentation</span>
+            <span class="tag">Insight Reporting</span>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="section">
+        <div class="section-title">Leadership &amp; Activities</div>
+        <ul class="sb-list">
+          <li><strong>Class Representative (CR)</strong> — UMT, 2022–Present<br>
+            <span style="font-size:0.72rem;color:var(--muted);">Liaison between students and faculty; coordinating academic matters and representing the class in institutional decisions.</span>
+          </li>
+          <li style="margin-top:4px;"><strong>Academic Project Team Lead</strong> — Multiple Projects<br>
+            <span style="font-size:0.72rem;color:var(--muted);">Consistently leads group projects — task allocation, timeline management, and delivery of presentations.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <div class="section-title">Areas of Interest</div>
+        <ul class="sb-list">
+          <li>Enterprise ERP &amp; Digital Transformation</li>
+          <li>Business Data Analytics</li>
+          <li>AI-driven Business Solutions</li>
+          <li>Process Optimisation &amp; Consulting</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <div class="section-title">Languages</div>
+        <ul class="sb-list">
+          <li><strong>Urdu</strong> — Native</li>
+          <li><strong>English</strong> — Professional Proficiency</li>
+        </ul>
+      </section>
+
+    </aside>
+
+  </div><!-- /cv-body -->
+
+</div><!-- /page -->
+
+<button class="download-btn" id="downloadBtn" title="Export as PDF">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+    <polyline points="7 10 12 15 17 10"/>
+    <line x1="12" y1="15" x2="12" y2="3"/>
+  </svg>
+  Export PDF
+</button>
+<script>
+  document.getElementById('downloadBtn').addEventListener('click', function () {
+    this.style.display = 'none';
+    window.print();
+    var btn = this;
+    window.addEventListener('afterprint', function restore() {
+      btn.style.display = '';
+      window.removeEventListener('afterprint', restore);
+    });
+  });
+</script>
+
+</body>
+</html>
